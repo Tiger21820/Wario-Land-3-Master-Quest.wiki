@@ -1,3 +1,5 @@
+To do: Fix the structure!
+
 The Hall of Fame!
 
 The Legendary Players:
