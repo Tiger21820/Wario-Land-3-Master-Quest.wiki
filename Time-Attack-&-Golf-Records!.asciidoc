@@ -1,0 +1,223 @@
+To do: Remove non-Master Quest listings...
+
+Time Attack Records:
+
+N1 Out of the Woods:
+001. 00:58 (SoapAgent)
+002. 02:15 (Tiger21820)
+003. 04:56 (Tiger21820, Hack)
+004. --:-- (Tiger21820, Master Quest)
+004. --:-- (Tiger21820, Virtual Console)
+
+N2 The Peaceful Village:
+001. 01:08 (SoapAgent)
+002. 01:37 (SoapAgent, Master Quest)
+003. 03:02 (Tiger21820, Master Quest)
+004. 11:29 (Tiger21820)
+005. 40:00 (Tiger21820, Hack)
+006. --:-- (Tiger21820, Virtual Console)
+
+N3 The Vast Plain:
+001. 01:53 (SoapAgent)
+002. 11:42 (Tiger21820)
+003. --:-- (Tiger21820, Master Quest)
+003. --:-- (Tiger21820, Hack)
+003. --:-- (Tiger21820, Virtual Console)
+
+N4 Bank of the Wild River:
+001. 01:31 (SoapAgent)
+002. 03:49 (Tiger21820, Master Quest)
+003. 12:00 (Tiger21820, Hack)
+004. 20:56 (Tiger21820)
+005. --:-- (Tiger21820, Virtual Console)
+
+N5 The Tidal Coast:
+001. 01:10 (SoapAgent)
+002. 02:42 (Tiger21820, Master Quest)
+003. 58:13 (Tiger21820, Hack)
+004. --:-- (Tiger21820)
+004. --:-- (Tiger21820, Virtual Console)
+
+N6 Sea Turtle Rocks:
+001. 02:00 (SoapAgent)
+002. 05:32 (Tiger21820, Master Quest)
+003. --:-- (Tiger21820)
+003. --:-- (Tiger21820, Hack)
+003. --:-- (Tiger21820, Virtual Console)
+
+W1 Desert Ruins:
+001. 01:06 (SoapAgent)
+002. 01:53 (SoapAgent, Master Quest)
+003. 02:15 (Tiger21820, Master Quest)
+004. 03:15 (Tiger21820)
+005. --:-- (Tiger21820, Hack)
+005. --:-- (Tiger21820, Virtual Console)
+
+W2 The Volcaino's Base:
+001. 01:58 (SoapAgent)
+002. 09:31 (Tiger21820)
+003. 57:37 (Tiger21820, Hack)
+004. --:-- (Tiger21820, Master Quest)
+004. --:-- (Tiger21820, Virtual Console)
+
+W3 The Pool of Rain:
+001. 01:23 (SoapAgent)
+002. 15:06 (Tiger21820)
+003. 31:55 (Tiger21820, Hack)
+004. 40:22 (Tiger21820, Master Quest)
+005. --:-- (Tiger21820, Virtual Console)
+
+W4 A Town in Chaos:
+001. 01:41 (SoapAgent)
+002. 07:35 (Tiger21820, Master Quest)
+003. 59:59 (Tiger21820)
+003. 59:59 (Tiger21820, Hack)
+005. --:-- (Tiger21820, Virtual Console)
+
+W5 Beneath the Waves:
+001. 01:58 (SoapAgent)
+002. 03:15 (Tiger21820)
+003. --:-- (Tiger21820, Master Quest)
+003. --:-- (Tiger21820, Hack)
+003. --:-- (Tiger21820, Virtual Console)
+
+W6 The West Crater:
+001. 01:55 (SoapAgent, Master Quest)
+002. 02:37 (SoapAgent)
+003. 08:38 (Tiger21820, Master Quest)
+004. 33:08 (Tiger21820, Hack)
+005. --:-- (Tiger21820)
+005. --:-- (Tiger21820, Virtual Console)
+
+S1 The Grasslands:
+001. 01:44 (SoapAgent)
+002. 04:01 (Tiger21820)
+003. 04:05 (Tiger21820, Master Quest)
+004. --:-- (Tiger21820, Hack)
+004. --:-- (Tiger21820, Virtual Console)
+
+S2 The Big Bridge:
+001. 00:51 (SoapAgent)
+002. 01:49 (Tiger21820)
+003. 02:32 (Tiger21820, Master Quest)
+004. 19:16 (Tiger21820, Hack)
+005. --:-- (Tiger21820, Virtual Console)
+
+S3 Tower of Revival:
+001. 02:38 (SoapAgent)
+002. --:-- (Tiger21820)
+002. --:-- (Tiger21820, Master Quest)
+002. --:-- (Tiger21820, Hack)
+002. --:-- (Tiger21820, Virtual Console)
+
+S4 The Steep Canyon:
+001. 01:49 (SoapAgent)
+002. 12:13 (Tiger21820, Master Quest)
+003. 48:02 (Tiger21820)
+004. --:-- (Tiger21820, Hack)
+004. --:-- (Tiger21820, Virtual Console)
+
+S5 Cave of Flames:
+001. 01:53 (SoapAgent)
+002. 10:13 (Tiger21820, Hack)
+003. 54:02 (Tiger21820)
+004. --:-- (Tiger21820, Master Quest)
+004. --:-- (Tiger21820, Virtual Console)
+
+S6 Above the Clouds:
+001. 02:01 (destroyer794, Master Quest, Discord)
+002. 02:47 (SoapAgent)
+003. 47:38 (Tiger21820, Master Quest)
+004. 59:59 (Tiger21820, Hack)
+004. 59:59 (Tiger21820)
+006. --:-- (Tiger21820, Virtual Console)
+
+E1 The Stagnant Swamp:
+001. 00:51 (SoapAgent)
+002. 01:10 (SoapAgent, Master Quest)
+003. 02:38 (Tiger21820, Master Quest)
+004. 43:45 (Tiger21820, Hack)
+005. --:-- (Tiger21820)
+005. --:-- (Tiger21820, Virtual Console)
+
+E2 The Frigid Sea:
+001. 00:54 (SoapAgent)
+002. 01:31 (Tiger21820, Master Quest)
+003. 01:37 (Tiger21820)
+003. 01:37 (SoapAgent, Master Quest)
+005. 23:59 (Tiger21820, Hack)
+006. --:-- (Tiger21820, Virtual Console)
+
+E3 Castle of Illusions:
+001. 01:46 (SoapAgent)
+002. 02:47 (SoapAgent, Master Quest)
+003. --:-- (Tiger21820)
+003. --:-- (Tiger21820, Master Quest)
+003. --:-- (Tiger21820, Hack)
+003. --:-- (Tiger21820, Virtual Console)
+
+E4 The Colossal Hole:
+001. 01:51 (SoapAgent)
+002. 03:50 (Tiger21820, Master Quest)
+003. 57:00 (Tiger21820)
+004. 59:59 (Tiger21820, Hack)
+005. --:-- (Tiger21820, Virtual Console)
+
+E5 The Warped Void:
+001. 01:09 (SoapAgent)
+002. 01:50 (SoapAgent, Master Quest)
+003. 03:18 (Tiger21820, Master Quest)
+004. 06:51 (Tiger21820)
+005. 09:59 (Tiger21820, Hack)
+006. --:-- (Tiger21820, Virtual Console)
+
+E6 The East Crater:
+001. 02:01 (SoapAgent)
+002. 03:12 (SoapAgent, Master Quest)
+003. --:-- (Tiger21820)
+003. --:-- (Tiger21820, Master Quest)
+003. --:-- (Tiger21820, Hack)
+003. --:-- (Tiger21820, Virtual Console)
+
+E7 Forest of Fear:
+001. 01:53 (SoapAgent)
+002. 03:16 (SoapAgent, Master Quest)
+003. 05:27 (Tiger21820, Master Quest)
+004. 14:32 (Tiger21820)
+005. 59:59 (Tiger21820, Hack)
+006. --:-- (Tiger21820, Virtual Console)
+
+Golf Records:
+
+Golf #1:
+001. -07 (SoapAgent)
+002. -04 (SoapAgent, Master Quest)
+002. -04 (Tiger21820)
+004. -02 (Tiger21820, Master Quest)
+005. +05 (Tiger21820, Hack)
+006. -- (Tiger21820, Virtual Console)
+
+Golf #2:
+001. -06 (SoapAgent)
+002. -03 (SoapAgent, Master Quest)
+003. ±00 (Tiger21820, Master Quest)
+003. ±00 (Tiger21820)
+005. +04 (Tiger21820, Hack)
+006. -- (Tiger21820, Virtual Console)
+
+Golf #3:
+001. -01 (Tiger21820, Master Quest)
+002. +01 (Tiger21820, Hack)
+003. +04 (SoapAgent, Master Quest)
+004. +06 (Tiger21820)
+005. -- (SoapAgent)
+005. -- (Tiger21820, Virtual Console)
+
+Golf #4:
+001. -03 (SoapAgent)
+002. +15 (SoapAgent, Master Quest)
+003. +21 (Tiger21820, Master Quest)
+004. +22 (Tiger21820)
+005. +46 (Tiger21820, Hack)
+006. -- (Tiger21820, Virtual Console)
+
