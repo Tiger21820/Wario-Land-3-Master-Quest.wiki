@@ -1,4 +1,4 @@
-To do: Remove non-Master Quest listings...
+To do: Remove non-Master Quest listings, and fix the structure!
 
 Time Attack Records:
 
@@ -221,3 +221,27 @@ Golf #4:
 005. +46 (Tiger21820, Hack)
 006. -- (Tiger21820, Virtual Console)
 
+Least Number of Restarts:
+001. 49 (Lotus_RT, Discord)
+002. 163 (SoapAgent)
+003. 169 (Tiger21820)
+
+Most Number of Restarts:
+001. 439 (Tiger21820)
+002. 279 (SoapAgent)
+003. 108 (Lotus_RT, Discord)
+
+Fastest 100% Completion Time:
+001. 04:36:08.990 (Lotus_RT, Discord)
+002. 07:11:28.500 (SoapAgent)
+003. 11:35:36.000 (Tiger21820)
+
+Fastest Any% Completion Time:
+001. 00:55:01.280 (Lotus_RT, Discord)
+002. 00:59:07.000 (SoapAgent)
+003. 11:35:36.000 (Tiger21820)
+XXX. 03:44:27.000 (Driekiann, Discord, Old)
+
+https://www.nintendo3dscentral.com/phpBB3/viewtopic.php?t=8
+
+https://www.nintendo3dscentral.com/phpBB3/viewtopic.php?t=225
