@@ -45,7 +45,9 @@ Honorable records:
 If you have completed the game, and want to be listed here and included in the credits for the next release, get in touch with me, and provide some proof that you have done so! RetroAchievements are proof enough for me! Keep in mind that if the credits list gets too full, names will be overwritten with newer ones! Names with no verifiable restart counts or times will be the first to be replaced! There will be no more permanent names on the list!
 
 ★ means that that name is currently on the in-game Hall of Fame at the end of the credits!
+
 ★★ means that the name is permanently on the in-game Hall of Fame!
 
 Go here for Time Attack records, Golf Records, and all other Wario Land records: https://www.nintendo3dscentral.com/phpBB3/viewtopic.php?f=51&t=225
+
 For the main page, go here: https://www.nintendo3dscentral.com/phpBB3/viewtopic.php?t=8
